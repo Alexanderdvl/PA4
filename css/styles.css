@@ -1,0 +1,1258 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap");
+
+:root {
+    --color-fondo: #101719;
+    --color-panel: #1d292b;
+    --color-texto: #f4f1e8;
+    --color-acento: #9bcf43;
+    --color-secundario: #c9d2cb;
+}
+
+/* La tipografía, los colores y el fondo visual de la página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-fondo);
+    background-image: linear-gradient(rgba(16, 23, 25, 0.88), rgba(16, 23, 25, 0.96)), url("../img/fondo.jpg");
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--color-texto);
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Oswald", sans-serif;
+    line-height: 1.15;
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--color-acento);
+}
+
+p {
+    margin-top: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* El encabezado centra el logo y destaca el nombre de la película. */
+.encabezado {
+    padding: 42px 20px 32px;
+    text-align: center;
+}
+
+.figura-logo {
+    width: min(100%, 420px);
+    margin: 0 auto 18px;
+}
+
+.logo {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+.encabezado h1 {
+    margin: 0 0 8px;
+    font-size: 2.5rem;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75);
+}
+
+.encabezado p {
+    margin-bottom: 0;
+    color: var(--color-secundario);
+}
+
+main {
+    width: min(100% - 40px, 1080px);
+    margin: 0 auto;
+}
+
+/* El resumen acomoda el texto y la imagen en dos columnas que responden al espacio. */
+.sobre-pelicula {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin: 18px 0 44px;
+    padding: 28px;
+    border: 1px solid rgba(155, 207, 67, 0.35);
+    border-radius: 10px;
+    background-color: rgba(29, 41, 43, 0.94);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+}
+
+.texto-pelicula {
+    flex: 1 1 52%;
+}
+
+.texto-pelicula p:last-child {
+    margin-bottom: 0;
+}
+
+.sobre-pelicula mark {
+    padding: 2px 5px;
+    border-radius: 3px;
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+.sobre-pelicula hr {
+    margin: 22px 0 14px;
+    border: 0;
+    border-top: 1px solid rgba(244, 241, 232, 0.22);
+}
+
+.nota {
+    color: var(--color-secundario);
+}
+
+.figura-pelicula {
+    flex: 1 1 48%;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+}
+
+.imagen-pelicula {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+}
+
+.atribucion-imagen {
+    margin-top: 8px;
+    color: var(--color-secundario);
+    font-size: 0.8rem;
+    text-align: right;
+}
+
+/* Columnas con Flexbox y espacio interior legible. */
+#personajes {
+    margin: 0 0 42px;
+    padding: 0 4px;
+}
+
+.columnas {
+    display: flex;
+    gap: 18px;
+}
+
+.tarjeta {
+    flex: 1 1 0;
+    padding: 22px;
+    border: 1px solid rgba(244, 241, 232, 0.13);
+    border-radius: 8px;
+    background-color: var(--color-panel);
+}
+
+.tarjeta h3 {
+    margin: 0 0 12px;
+}
+
+.tarjeta p {
+    margin-bottom: 0;
+    color: var(--color-secundario);
+}
+
+.acento {
+    margin-right: 8px;
+    color: var(--color-acento);
+}
+
+/* Iconos de Font Awesome usados en la ficha. */
+.seccion-iconos {
+    margin-bottom: 36px;
+    padding: 24px 28px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.82);
+}
+
+.lista-iconos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 30px;
+}
+
+.lista-iconos p {
+    margin: 0;
+}
+
+.lista-iconos i {
+    width: 24px;
+    color: var(--color-acento);
+    text-align: center;
+}
+
+.cita-fuente {
+    margin: 12px 0 0;
+    color: var(--color-secundario);
+    font-size: 0.9rem;
+}
+
+/* La referencia bibliográfica muestra la fuente usada con sangría francesa APA. */
+.referencias {
+    margin-bottom: 38px;
+    padding: 24px 28px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.82);
+}
+
+.referencia {
+    margin: 0;
+    padding-left: 2em;
+    color: var(--color-secundario);
+    text-indent: -2em;
+    overflow-wrap: anywhere;
+}
+
+.referencia a {
+    color: var(--color-texto);
+}
+
+.credito-fondo {
+    margin: 8px 0 0;
+    color: var(--color-secundario);
+    font-size: 0.8rem;
+}
+
+/* La colección conceptual presenta productos en una cuadrícula adaptable. */
+.coleccion-merch {
+    margin-bottom: 42px;
+}
+
+.categoria-merch + .categoria-merch {
+    margin-top: 32px;
+}
+
+.categoria-merch > h2 {
+    margin-bottom: 16px;
+}
+
+.aviso-merch {
+    margin: 0 0 22px;
+    padding: 14px 18px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.88);
+    color: var(--color-secundario);
+}
+
+.productos-merch {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.categoria-merch-individual .productos-merch {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.producto-merch {
+    overflow: hidden;
+    border: 1px solid rgba(244, 241, 232, 0.13);
+    border-radius: 8px;
+    background-color: var(--color-panel);
+}
+
+.producto-merch img {
+    width: 100%;
+    height: 230px;
+    padding: 22px;
+    background: linear-gradient(145deg, rgba(155, 207, 67, 0.12), rgba(8, 13, 14, 0.72));
+    object-fit: contain;
+}
+
+.producto-info {
+    padding: 18px;
+}
+
+.producto-merch h3 {
+    margin: 0 0 8px;
+    font-size: 1.35rem;
+}
+
+.producto-merch p {
+    margin: 0;
+    color: var(--color-secundario);
+}
+
+/* Los enlaces oficiales quedan agrupados en una sección visible y adaptable. */
+.seccion-oficial {
+    margin-bottom: 38px;
+    padding: 24px 28px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.82);
+}
+
+.enlaces-oficiales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 28px;
+}
+
+.enlace-oficial {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--color-texto);
+    text-decoration-color: var(--color-acento);
+    text-underline-offset: 5px;
+}
+
+.enlace-oficial:hover,
+.enlace-oficial:focus-visible {
+    color: var(--color-acento);
+}
+
+.enlace-oficial i {
+    color: var(--color-acento);
+}
+
+.titulo-redes {
+    margin: 24px 0 12px;
+}
+
+.redes-sociales {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.enlace-social {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid rgba(244, 241, 232, 0.2);
+    border-radius: 6px;
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+.enlace-social i {
+    color: var(--color-acento);
+}
+
+.enlace-social:hover,
+.enlace-social:focus-visible {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+}
+
+.seccion-agenda,
+.seccion-mapa {
+    margin-bottom: 38px;
+    padding: 24px 28px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.9);
+}
+
+.seccion-agenda > p,
+.seccion-mapa > p {
+    color: var(--color-secundario);
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+.tabla-agenda {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: rgba(16, 23, 25, 0.8);
+}
+
+.tabla-agenda caption {
+    padding: 0 0 12px;
+    color: var(--color-secundario);
+    text-align: left;
+}
+
+.tabla-agenda th,
+.tabla-agenda td {
+    padding: 12px 14px;
+    border: 1px solid rgba(244, 241, 232, 0.2);
+    text-align: left;
+}
+
+.tabla-agenda thead th {
+    background-color: rgba(155, 207, 67, 0.16);
+    color: var(--color-acento);
+}
+
+.tabla-agenda tbody tr:nth-child(even) {
+    background-color: rgba(244, 241, 232, 0.06);
+}
+
+.tabla-agenda tbody th {
+    color: var(--color-texto);
+}
+
+.tabla-agenda tfoot td {
+    color: var(--color-secundario);
+    font-size: 0.9rem;
+}
+
+.mapa-contenedor {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 1px solid rgba(244, 241, 232, 0.2);
+    border-radius: 8px;
+    background-color: var(--color-fondo);
+}
+
+.mapa-contenedor iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.seccion-formulario {
+    margin-bottom: 42px;
+    padding: 24px 28px;
+    border-left: 4px solid var(--color-acento);
+    background-color: rgba(29, 41, 43, 0.9);
+}
+
+.seccion-formulario > p {
+    color: var(--color-secundario);
+}
+
+.formulario-campos,
+.grupo-opciones {
+    min-width: 0;
+    margin: 0;
+    border: 1px solid rgba(244, 241, 232, 0.2);
+    border-radius: 6px;
+}
+
+.formulario-campos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 20px;
+}
+
+.formulario-campos > legend,
+.grupo-opciones > legend {
+    padding: 0 8px;
+    color: var(--color-acento);
+    font-family: "Oswald", sans-serif;
+}
+
+.campo-formulario {
+    display: grid;
+    gap: 6px;
+}
+
+.campo-formulario label,
+.opcion-formulario label {
+    color: var(--color-texto);
+}
+
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 9px 11px;
+    border: 1px solid rgba(244, 241, 232, 0.35);
+    border-radius: 4px;
+    background-color: #101719;
+    color: var(--color-texto);
+    font: inherit;
+}
+
+.campo-formulario textarea {
+    resize: vertical;
+}
+
+.campo-formulario input:focus-visible,
+.campo-formulario select:focus-visible,
+.campo-formulario textarea:focus-visible,
+.opcion-formulario input:focus-visible,
+.botones-formulario button:focus-visible {
+    outline: 2px solid var(--color-acento);
+    outline-offset: 2px;
+}
+
+.campo-formulario input:user-invalid,
+.campo-formulario select:user-invalid,
+.campo-formulario textarea:user-invalid {
+    border-color: #ff8585;
+    box-shadow: 0 0 0 1px #ff8585;
+}
+
+.campo-formulario input:user-valid,
+.campo-formulario select:user-valid,
+.campo-formulario textarea:user-valid {
+    border-color: var(--color-acento);
+}
+
+.grupo-opciones {
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 1 / -1;
+    gap: 10px 20px;
+    padding: 12px 14px;
+}
+
+.opcion-formulario {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.opcion-formulario input {
+    flex: 0 0 auto;
+    width: 18px;
+    height: 18px;
+    margin: 4px 0 0;
+    accent-color: var(--color-acento);
+}
+
+.opcion-formulario input:user-invalid {
+    outline: 2px solid #ff8585;
+    outline-offset: 2px;
+}
+
+.opcion-novedades,
+.botones-formulario {
+    grid-column: 1 / -1;
+}
+
+.botones-formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botones-formulario button {
+    min-height: 44px;
+    padding: 9px 16px;
+    border: 1px solid var(--color-acento);
+    border-radius: 4px;
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.botones-formulario button[type="reset"] {
+    background-color: transparent;
+    color: var(--color-texto);
+}
+
+.botones-formulario button:hover {
+    filter: brightness(1.12);
+}
+
+/* El pie de página. */
+.pie {
+    padding: 18px 20px;
+    background-color: rgba(8, 13, 14, 0.9);
+    color: var(--color-secundario);
+    text-align: center;
+}
+
+.pie p {
+    margin: 0;
+}
+
+.pie span {
+    color: var(--color-texto);
+    font-weight: 700;
+}
+
+/* En pantallas estrechas, las columnas se apilan para conservar la lectura. */
+@media (max-width: 700px) {
+    .encabezado {
+        padding-top: 28px;
+    }
+
+    .encabezado h1 {
+        font-size: 2rem;
+    }
+
+    .sobre-pelicula,
+    .columnas {
+        flex-direction: column;
+    }
+
+    .sobre-pelicula {
+        gap: 22px;
+        padding: 22px;
+    }
+
+    .figura-pelicula {
+        max-width: 100%;
+    }
+
+    .lista-iconos {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Base de navegación: el desplazamiento suave conecta las anclas del menú. */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+main {
+    width: calc(100% - 40px);
+    max-width: 1080px;
+}
+
+/* Accesibilidad: el enlace aparece al navegar con teclado y salta al main. */
+.saltar-contenido {
+    position: fixed;
+    top: 8px;
+    left: 8px;
+    z-index: 1200;
+    padding: 10px 14px;
+    transform: translateY(-150%);
+    background: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+.saltar-contenido:focus {
+    transform: translateY(0);
+}
+
+a:focus-visible,
+main:focus-visible {
+    outline: 3px solid var(--color-acento);
+    outline-offset: 4px;
+}
+
+/* Menú: sticky evita perder la navegación y z-index la sitúa sobre las secciones. */
+.barra-superior {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 72px;
+    padding: 10px max(20px, calc((100% - 1080px) / 2));
+    border-bottom: 1px solid rgba(244, 241, 232, 0.12);
+    background: rgba(12, 18, 19, 0.96);
+    backdrop-filter: blur(10px);
+}
+
+.marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-texto);
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.marca img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 8px 11px;
+    border-radius: 4px;
+    color: var(--color-secundario);
+    text-decoration: none;
+    transition: color 180ms ease, background-color 180ms ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu a[aria-current="page"] {
+    background-color: rgba(155, 207, 67, 0.14);
+    color: var(--color-acento);
+}
+
+.menu a:active {
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+/* Cabecera de las páginas: mantiene un tamaño legible y separa el hero del menú. */
+.encabezado h1 {
+    font-size: 2.8rem;
+}
+
+.encabezado-interno {
+    padding: 62px 20px 48px;
+}
+
+.sobrelinea {
+    margin-bottom: 8px;
+    color: var(--color-acento);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.titulo-seccion {
+    margin-bottom: 20px;
+}
+
+.titulo-seccion h2 {
+    margin-bottom: 0;
+}
+
+/* Imágenes: aspect-ratio y object-fit mantienen el encuadre sin deformación. */
+.logo {
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+.figura-pelicula {
+    position: relative;
+}
+
+.imagen-pelicula {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    filter: saturate(0.78);
+    transition: filter 240ms ease, transform 240ms ease;
+}
+
+/* La etiqueta absolute queda dentro de la figura relative y se suaviza con opacity. */
+.etiqueta-visual {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 9px;
+    border-radius: 3px;
+    background: var(--color-acento);
+    color: var(--color-fondo);
+    font-size: 0.72rem;
+    font-weight: 700;
+    opacity: 0.92;
+}
+
+/* Efectos de imagen: cambia el filtro y escala levemente solo al pasar el puntero. */
+.figura-pelicula:hover .imagen-pelicula {
+    filter: brightness(1.1);
+    transform: scale(1.02);
+}
+
+/* Tarjetas internas: la transición combina movimiento y sombra para indicar interacción. */
+.tarjeta {
+    flex: 1 1 220px;
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+}
+
+.acento {
+    display: inline-block;
+    transform: rotate(-4deg);
+}
+
+.banner-personajes {
+    margin: 0 0 42px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.banner-personajes img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #050707;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    filter: saturate(0.88);
+    transition: filter 260ms ease, transform 260ms ease;
+}
+
+.banner-personajes:hover img {
+    filter: saturate(1.12);
+    transform: scale(1.025);
+}
+
+.banner-personajes figcaption {
+    margin-top: 8px;
+    color: var(--color-secundario);
+    font-size: 0.72rem;
+}
+
+.tarjeta-equipo a,
+.enlace-mas a {
+    color: var(--color-acento);
+    text-underline-offset: 4px;
+}
+
+.tarjeta-equipo a {
+    display: inline-block;
+    margin-top: 18px;
+}
+
+.nota-accesible {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin: 0 0 40px;
+    padding: 18px 22px;
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 6px;
+    color: var(--color-secundario);
+}
+
+.nota-accesible i {
+    margin-top: 4px;
+    color: var(--color-acento);
+}
+
+.nota-accesible p {
+    margin: 0;
+}
+
+/* Video: queda adaptable y muestra el poster mientras el estudiante añade el MP4. */
+.video-local {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #050707;
+}
+
+.enlace-mas {
+    margin: 20px 0 0;
+    text-align: right;
+}
+
+.enlace-social {
+    transition: color 180ms ease, border-color 180ms ease;
+}
+
+.enlace-social i {
+    filter: grayscale(0.25);
+}
+
+.enlace-social:hover i {
+    filter: grayscale(0);
+}
+
+/* El botón fixed permite volver al inicio desde cualquier punto del documento. */
+.volver-arriba {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 900;
+    display: grid;
+    width: 46px;
+    aspect-ratio: 1;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--color-acento);
+    color: var(--color-fondo);
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.volver-arriba:hover {
+    transform: translateY(-4px);
+    background-color: var(--color-texto);
+}
+
+/* Pie y referencias: mantienen la autoría y las fuentes legibles en ambas páginas. */
+.referencias {
+    overflow: hidden;
+}
+
+.referencia {
+    margin-bottom: 12px;
+}
+
+.referencia:last-child {
+    margin-bottom: 0;
+}
+
+/* Adaptación móvil: el menú se apila y las columnas conservan espacio de lectura. */
+@media (max-width: 760px) {
+    .barra-superior {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px 16px;
+    }
+
+    .menu {
+        justify-content: flex-start;
+        gap: 2px;
+    }
+
+    .menu a {
+        padding: 7px 9px;
+        font-size: 0.9rem;
+    }
+
+    .encabezado {
+        padding-top: 34px;
+    }
+
+    .encabezado h1 {
+        font-size: 2rem;
+    }
+
+    .sobre-pelicula {
+        flex-direction: column;
+    }
+
+    .figura-pelicula {
+        max-width: 100%;
+    }
+
+    .seccion-iconos,
+    .seccion-oficial,
+    .seccion-agenda,
+    .seccion-mapa,
+    .seccion-formulario,
+    .referencias,
+    .seccion-video {
+        padding: 22px;
+    }
+
+    .formulario-campos {
+        grid-template-columns: 1fr;
+    }
+
+    .grupo-opciones,
+    .opcion-novedades,
+    .botones-formulario {
+        grid-column: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ==========================================
+   PA4 - INTEGRACION CON BOOTSTRAP 5.3
+   ========================================== */
+
+/* Contenedor de tarjetas */
+#personajes .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+}
+
+/* Grid de Bootstrap */
+#personajes .row {
+    margin-top: 10px;
+}
+
+/* Adaptación de las Cards */
+#personajes .tarjeta {
+    display: flex;
+    flex-direction: column;
+    flex: initial;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 8px;
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+#personajes .tarjeta .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+}
+
+#personajes .tarjeta h3 {
+    color: var(--color-texto);
+}
+
+#personajes .tarjeta p {
+    color: var(--color-secundario);
+}
+
+/* Botones Bootstrap */
+#personajes .btn {
+    margin-top: auto;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    transition: transform 180ms ease, filter 180ms ease;
+}
+
+#personajes .btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.15);
+}
+
+#personajes .btn-primary {
+    border-color: var(--color-acento);
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+#personajes .btn-outline-warning {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+}
+
+#personajes .btn-outline-warning:hover {
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+#personajes .btn-outline-light {
+    border-color: var(--color-secundario);
+    color: var(--color-texto);
+}
+
+#personajes .btn-outline-light:hover {
+    background-color: var(--color-texto);
+    color: var(--color-fondo);
+}
+
+/* Slider bxSlider */
+.slider-doomsday {
+    margin-bottom: 25px;
+}
+
+.slider-doomsday > div {
+    padding: 20px;
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+.slider-doomsday h3 {
+    color: var(--color-acento);
+}
+
+.bx-wrapper {
+    border: 1px solid rgba(155, 207, 67, 0.3);
+    border-radius: 8px;
+    background: var(--color-panel);
+    box-shadow: none;
+}
+
+.bx-wrapper .bx-pager-link.active,
+.bx-wrapper .bx-pager-link:hover {
+    background-color: var(--color-acento);
+}
+
+/* Compatibilidad móvil */
+@media (max-width: 767px) {
+    #personajes .tarjeta {
+        width: 100%;
+    }
+
+    .slider-doomsday > div {
+        padding: 15px;
+    }
+}
+
+
+/* Botones de las tarjetas del inicio */
+.seccion-personajes .tarjeta a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    background: #c9a227;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c9a227;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.seccion-personajes .tarjeta a:hover {
+    background: transparent;
+    color: #c9a227;
+    transform: translateY(-3px);
+}
+
+
+/* Botones del slider de paginas oficiales */
+.enlace-slider {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 22px;
+    background: #c9a227;
+    color: #111 !important;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #c9a227;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.enlace-slider:hover {
+    background: transparent;
+    color: #c9a227 !important;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   COMUNIDAD - ESTILO AVENGERS DOOMSDAY
+   ========================================= */
+
+/* Seccion de actividades */
+.actividades-comunidad {
+    position: relative;
+    padding: 45px 25px;
+    margin-top: 35px !important;
+    margin-bottom: 45px !important;
+    background: linear-gradient(145deg, #101b19, #080d0c);
+    border: 1px solid rgba(201, 162, 39, 0.35);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Titulo de actividades */
+.actividades-comunidad h2 {
+    color: #d9b64c;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 35px !important;
+}
+
+/* Tarjetas */
+.actividades-comunidad .card {
+    background: linear-gradient(160deg, #172521, #0b1110);
+    color: #e6e6e6;
+    border: 1px solid rgba(201, 162, 39, 0.45);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.actividades-comunidad .card:hover {
+    transform: translateY(-7px);
+    border-color: #d9b64c;
+}
+
+/* Fotografias */
+.actividades-comunidad .card-img-top {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-bottom: 2px solid #b89635;
+}
+
+/* Textos de tarjetas */
+.actividades-comunidad .card-body {
+    padding: 22px;
+}
+
+.actividades-comunidad .card-title {
+    color: #d9b64c;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.actividades-comunidad .card-text {
+    color: #c6ceca;
+    line-height: 1.7;
+}
+
+/* Botones dorados */
+.actividades-comunidad .btn-primary,
+.actividades-comunidad .btn-outline-warning,
+.actividades-comunidad .btn-outline-dark {
+    background: #b89635;
+    border: 1px solid #d9b64c;
+    color: #101411 !important;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 10px 16px;
+    transition: 0.3s ease;
+}
+
+.actividades-comunidad .btn-primary:hover,
+.actividades-comunidad .btn-outline-warning:hover,
+.actividades-comunidad .btn-outline-dark:hover {
+    background: transparent;
+    color: #e0bd55 !important;
+    border-color: #e0bd55;
+    transform: translateY(-2px);
+}
+
+/* Grupo de botones */
+.actividades-comunidad .btn-group {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.actividades-comunidad .btn-group .btn {
+    border-radius: 6px !important;
+}
+
+/* Boton deshabilitado */
+.actividades-comunidad .btn:disabled {
+    background: #343c38;
+    border-color: #59645d;
+    color: #aeb8b1 !important;
+    opacity: 0.7;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 576px) {
+    .actividades-comunidad {
+        padding: 25px 15px;
+    }
+
+    .actividades-comunidad .card-img-top {
+        height: 190px;
+    }
+}
+
