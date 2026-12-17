@@ -1325,3 +1325,350 @@ main:focus-visible {
     left: 0;
     transform: none;
 }
+
+
+/* ==========================================
+   22. INTEGRACIÓN VISUAL DE BOOTSTRAP
+   Tema oscuro Avengers: Doomsday
+   ========================================== */
+
+/* Texto general de componentes Bootstrap */
+
+.text-body,
+.text-dark {
+    color: var(--color-texto) !important;
+}
+
+/* ACORDEONES */
+
+.accordion {
+    --bs-accordion-color: var(--color-texto);
+    --bs-accordion-bg: var(--color-panel);
+    --bs-accordion-border-color: rgba(155, 207, 67, 0.25);
+    --bs-accordion-btn-color: var(--color-texto);
+    --bs-accordion-btn-bg: #172322;
+    --bs-accordion-active-color: var(--color-acento);
+    --bs-accordion-active-bg: #263432;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(155, 207, 67, 0.2);
+    --bs-accordion-inner-border-radius: 6px;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+    overflow: hidden;
+    border: 1px solid var(--bs-accordion-border-color);
+    border-radius: 7px !important;
+    background-color: var(--color-panel);
+}
+
+.accordion-button {
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--color-acento);
+    background-color: #263432;
+    box-shadow: none;
+}
+
+.accordion-button::after {
+    filter: invert(85%) sepia(35%) saturate(600%) hue-rotate(35deg);
+}
+
+.accordion-button:focus {
+    border-color: var(--color-acento);
+    box-shadow: 0 0 0 0.2rem rgba(155, 207, 67, 0.2);
+}
+
+.accordion-body {
+    background-color: #172322;
+    color: var(--color-secundario);
+    line-height: 1.7;
+}
+
+/* ALERTAS */
+
+.alert {
+    border-radius: 7px;
+    line-height: 1.6;
+}
+
+.alert-info {
+    border-color: rgba(155, 207, 67, 0.35);
+    background-color: #1d302b;
+    color: var(--color-texto);
+}
+
+.alert-info i {
+    color: var(--color-acento);
+}
+
+.alert-success {
+    border-color: rgba(155, 207, 67, 0.4);
+    background-color: #1d302b;
+    color: var(--color-texto);
+}
+
+.alert-warning {
+    border-color: rgba(255, 193, 7, 0.35);
+    background-color: #332d1b;
+    color: #f4e6b5;
+}
+
+/* BADGES */
+
+.badge.text-bg-success {
+    background-color: var(--color-acento) !important;
+    color: var(--color-fondo) !important;
+}
+
+.badge.text-bg-secondary {
+    background-color: #465653 !important;
+    color: var(--color-texto) !important;
+}
+
+.badge.text-bg-info {
+    background-color: #315b59 !important;
+    color: #e5f5ef !important;
+}
+
+.badge.text-bg-primary {
+    background-color: #30463e !important;
+    color: var(--color-acento) !important;
+}
+
+.badge.text-bg-warning {
+    background-color: #8b702b !important;
+    color: #fff8df !important;
+}
+
+/* TARJETAS BOOTSTRAP */
+
+.card {
+    border-color: rgba(155, 207, 67, 0.25);
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+.card .card-title {
+    color: var(--color-acento);
+    font-family: "Oswald", sans-serif;
+}
+
+.card .card-text {
+    color: var(--color-secundario);
+}
+
+.card .card-footer {
+    border-top-color: rgba(244, 241, 232, 0.12);
+    background-color: rgba(8, 13, 14, 0.35);
+}
+
+/* TABLAS BOOTSTRAP */
+
+.table {
+    --bs-table-color: var(--color-texto);
+    --bs-table-bg: #172322;
+    --bs-table-border-color: rgba(244, 241, 232, 0.18);
+    --bs-table-striped-color: var(--color-texto);
+    --bs-table-striped-bg: rgba(155, 207, 67, 0.06);
+    --bs-table-hover-color: var(--color-acento);
+    --bs-table-hover-bg: rgba(155, 207, 67, 0.1);
+}
+
+.table thead th {
+    background-color: #263432;
+    color: var(--color-acento);
+}
+
+.table-responsive {
+    border-radius: 6px;
+}
+
+/* FORMULARIOS BOOTSTRAP */
+
+.form-control,
+.form-select {
+    border-color: rgba(244, 241, 232, 0.25);
+    background-color: #101719;
+    color: var(--color-texto);
+}
+
+.form-control::placeholder {
+    color: #aab5ad;
+    opacity: 1;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-acento);
+    background-color: #172322;
+    color: var(--color-texto);
+    box-shadow: 0 0 0 0.2rem rgba(155, 207, 67, 0.2);
+}
+
+.form-select option {
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+.form-check-input {
+    border-color: rgba(244, 241, 232, 0.5);
+    background-color: #101719;
+}
+
+.form-check-input:checked {
+    border-color: var(--color-acento);
+    background-color: var(--color-acento);
+}
+
+.form-check-input:focus {
+    border-color: var(--color-acento);
+    box-shadow: 0 0 0 0.2rem rgba(155, 207, 67, 0.2);
+}
+
+.form-check-label,
+.form-label,
+.form-text {
+    color: var(--color-secundario);
+}
+
+/* BOTONES BOOTSTRAP */
+
+.btn-success {
+    border-color: var(--color-acento);
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+    font-weight: 700;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    border-color: #b4e66b;
+    background-color: #b4e66b;
+    color: var(--color-fondo);
+}
+
+.btn-outline-success {
+    border-color: var(--color-acento);
+    color: var(--color-acento);
+}
+
+.btn-outline-success:hover {
+    border-color: var(--color-acento);
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+}
+
+/* DATATABLES */
+
+.dataTables_wrapper {
+    color: var(--color-texto);
+}
+
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter,
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+    margin-top: 12px;
+    color: var(--color-secundario) !important;
+}
+
+.dataTables_wrapper .dataTables_filter input,
+.dataTables_wrapper .dataTables_length select {
+    margin-left: 6px;
+    border: 1px solid rgba(155, 207, 67, 0.4);
+    border-radius: 4px;
+    background-color: #101719;
+    color: var(--color-texto);
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 4px;
+    color: var(--color-texto) !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+    border-color: var(--color-acento) !important;
+    background: var(--color-acento) !important;
+    color: var(--color-fondo) !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    border-color: var(--color-acento) !important;
+    background: #263432 !important;
+    color: var(--color-acento) !important;
+}
+
+/* COMUNIDAD: BADGES Y COMPONENTES */
+
+.actividades-comunidad .badge {
+    margin-bottom: 8px;
+}
+
+.actividades-comunidad .alert {
+    text-align: left;
+}
+
+/* REFERENCIAS */
+
+.referencias-bootstrap {
+    background-color: var(--color-panel);
+    color: var(--color-texto);
+}
+
+.referencias-bootstrap h2 {
+    color: var(--color-acento);
+}
+
+.referencia-bootstrap {
+    color: var(--color-secundario);
+}
+
+.referencia-bootstrap a {
+    color: var(--color-acento);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.referencia-bootstrap a:hover {
+    color: #c5ed83;
+}
+
+/* ACCESIBILIDAD: CONTRASTE Y FOCO */
+
+.btn:focus-visible,
+.accordion-button:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible {
+    outline: 2px solid var(--color-acento);
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE: COMPONENTES BOOTSTRAP */
+
+@media (max-width: 576px) {
+
+    .referencias-bootstrap {
+        padding: 18px;
+    }
+
+    .referencias-bootstrap h2 {
+        font-size: 1.5rem;
+    }
+
+    .accordion-button {
+        padding: 14px;
+        font-size: 0.95rem;
+    }
+
+    .accordion-body {
+        padding: 14px;
+    }
+
+    .dataTables_wrapper .dataTables_filter input {
+        max-width: 150px;
+    }
+}
