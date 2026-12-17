@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,18 +11,23 @@
 
     <link rel="icon" type="image/svg+xml" href="../img/simbolo-doomsday.svg">
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <!-- Bootstrap 5.3 -->
+    <!-- Bootstrap 5.3.3 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Estilos propios -->
     <link rel="stylesheet" href="../css/styles.css">
 
     <style>
+        /* Estilos exclusivos de la página de merch */
+
         .producto-bootstrap {
             background: var(--color-panel, #1d292b);
             color: var(--color-texto, #f4f1e8);
@@ -59,29 +65,36 @@
 
 <body>
 
+    <!-- Accesibilidad -->
     <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
     <!-- NAVBAR BOOTSTRAP -->
     <header id="top">
+
         <nav class="navbar navbar-expand-lg navbar-dark barra-superior">
-            <div class="container-fluid">
+            <div class="container">
 
                 <a class="navbar-brand marca" href="../index.html" aria-label="Avengers: Doomsday, inicio">
                     <img src="../img/simbolo-doomsday.svg" alt="">
                     <span>DOOMSDAY</span>
                 </a>
 
-                <button class="navbar-toggler" type="button"
+                <button class="navbar-toggler"
+                    type="button"
                     data-bs-toggle="collapse"
                     data-bs-target="#menuPrincipal"
                     aria-controls="menuPrincipal"
                     aria-expanded="false"
                     aria-label="Abrir menú de navegación">
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
 
                 <div class="collapse navbar-collapse" id="menuPrincipal">
+
                     <ul class="navbar-nav ms-auto menu">
+
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="../index.html#pelicula">Sinopsis</a></li>
                         <li class="nav-item"><a class="nav-link" href="equipo.html">Personajes</a></li>
@@ -89,38 +102,70 @@
                         <li class="nav-item"><a class="nav-link active" href="merch.html" aria-current="page">Merch</a></li>
                         <li class="nav-item"><a class="nav-link" href="comunidad.html">Comunidad</a></li>
                         <li class="nav-item"><a class="nav-link" href="referencias.html">Fuentes</a></li>
+
                     </ul>
+
                 </div>
 
             </div>
         </nav>
+
     </header>
 
     <main id="contenido" tabindex="-1">
 
         <!-- ENCABEZADO -->
-        <section class="encabezado encabezado-interno text-center" aria-labelledby="titulo-principal">
+        <section class="encabezado encabezado-interno text-center"
+            aria-labelledby="titulo-principal">
+
             <div class="container">
-                <p class="sobrelinea">COLECCIÓN DE FANS</p>
+
+                <span class="badge text-bg-success mb-3">
+                    COLECCIÓN DE FANS
+                </span>
+
                 <h1 id="titulo-principal">Merch de Avengers: Doomsday</h1>
-                <p>Diseños conceptuales para llevar contigo el universo de la película.</p>
+
+                <p>
+                    Diseños conceptuales para llevar contigo el universo de la película.
+                </p>
+
             </div>
+
         </section>
 
         <div class="container py-5">
 
+            <!-- AVISO INFORMATIVO -->
+            <div class="alert alert-info mb-5" role="note">
+
+                <i class="fa-solid fa-circle-info me-2" aria-hidden="true"></i>
+
+                Esta sección presenta productos conceptuales inspirados
+                en el universo Marvel con fines académicos e informativos.
+
+            </div>
+
             <!-- COLECCIONABLES -->
-            <section class="seccion-productos" aria-labelledby="titulo-coleccionables">
+            <section class="seccion-productos"
+                aria-labelledby="titulo-coleccionables">
 
                 <h2 class="titulo-categoria" id="titulo-coleccionables">
+
                     <i class="fa-solid fa-box-open" aria-hidden="true"></i>
                     Coleccionables
+
+                    <span class="badge text-bg-secondary ms-2">2 productos</span>
+
                 </h2>
 
                 <div class="row g-4">
 
+                    <!-- FUNKO POP -->
                     <div class="col-12 col-md-6">
+
                         <article class="card producto-bootstrap">
+
                             <img src="../img/funko%20pop.jpg"
                                 class="card-img-top"
                                 alt="Colección de figuras Funko Pop de personajes de Avengers: Doomsday"
@@ -128,16 +173,26 @@
                                 decoding="async">
 
                             <div class="card-body">
+
+                                <span class="badge text-bg-success mb-2">Coleccionable</span>
+
                                 <h3 class="card-title h4">Figuras Funko Pop</h3>
+
                                 <p class="card-text">
                                     Personajes y equipos del multiverso en formato coleccionable.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
 
+                    <!-- PALOMERA -->
                     <div class="col-12 col-md-6">
+
                         <article class="card producto-bootstrap">
+
                             <img src="../img/avengers-doomsday-palomera-cinemex-dr-doom.webp"
                                 class="card-img-top"
                                 alt="Palomera coleccionable con diseño de la máscara de Doctor Doom"
@@ -145,29 +200,45 @@
                                 decoding="async">
 
                             <div class="card-body">
+
+                                <span class="badge text-bg-success mb-2">Edición temática</span>
+
                                 <h3 class="card-title h4">Palomera de Doctor Doom</h3>
+
                                 <p class="card-text">
                                     Una pieza temática para acompañar una noche de película.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
 
                 </div>
+
             </section>
 
             <!-- JUGUETES -->
-            <section class="seccion-productos" aria-labelledby="titulo-juguetes">
+            <section class="seccion-productos"
+                aria-labelledby="titulo-juguetes">
 
                 <h2 class="titulo-categoria" id="titulo-juguetes">
+
                     <i class="fa-solid fa-robot" aria-hidden="true"></i>
                     Juguetes
+
+                    <span class="badge text-bg-secondary ms-2">2 productos</span>
+
                 </h2>
 
                 <div class="row g-4">
 
+                    <!-- MARVEL LEGENDS -->
                     <div class="col-12 col-md-6">
+
                         <article class="card producto-bootstrap">
+
                             <img src="../img/legends-compacto.png"
                                 class="card-img-top"
                                 alt="Colección de figuras de acción Marvel Legends de Avengers: Doomsday"
@@ -175,16 +246,26 @@
                                 decoding="async">
 
                             <div class="card-body">
+
+                                <span class="badge text-bg-primary mb-2">Figuras de acción</span>
+
                                 <h3 class="card-title h4">Figuras Marvel Legends</h3>
+
                                 <p class="card-text">
                                     Héroes y villanos para ampliar tu colección de figuras de acción.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
 
+                    <!-- THOR -->
                     <div class="col-12 col-md-6">
+
                         <article class="card producto-bootstrap">
+
                             <img src="../img/thor-compacto.png"
                                 class="card-img-top"
                                 alt="Figura de acción de Thor de Avengers: Doomsday"
@@ -192,29 +273,44 @@
                                 decoding="async">
 
                             <div class="card-body">
+
+                                <span class="badge text-bg-primary mb-2">Personaje Marvel</span>
+
                                 <h3 class="card-title h4">Figura de Thor</h3>
+
                                 <p class="card-text">
                                     Una figura articulada inspirada en el héroe asgardiano.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
 
                 </div>
+
             </section>
 
             <!-- ROPA -->
-            <section class="seccion-productos" aria-labelledby="titulo-ropa">
+            <section class="seccion-productos"
+                aria-labelledby="titulo-ropa">
 
                 <h2 class="titulo-categoria" id="titulo-ropa">
+
                     <i class="fa-solid fa-shirt" aria-hidden="true"></i>
                     Ropa
+
+                    <span class="badge text-bg-secondary ms-2">1 producto</span>
+
                 </h2>
 
                 <div class="row g-4">
 
                     <div class="col-12 col-md-6 col-lg-4">
+
                         <article class="card producto-bootstrap">
+
                             <img src="../img/img_3532.jpg"
                                 class="card-img-top"
                                 alt="Camiseta negra conceptual con diseño de Avengers: Doomsday"
@@ -222,32 +318,142 @@
                                 decoding="async">
 
                             <div class="card-body">
+
+                                <span class="badge text-bg-warning mb-2">Vestimenta</span>
+
                                 <h3 class="card-title h4">Playera del multiverso</h3>
+
                                 <p class="card-text">
                                     Una propuesta de camiseta con ilustración inspirada en la película.
                                 </p>
+
                             </div>
+
                         </article>
+
                     </div>
 
                 </div>
+
             </section>
 
+            <!-- ACCORDION: INFORMACIÓN DE LA COLECCIÓN -->
+            <section class="mb-5" aria-labelledby="titulo-informacion">
+
+                <h2 class="titulo-categoria" id="titulo-informacion">
+                    Información de la colección
+                </h2>
+
+                <div class="accordion" id="informacionMerch">
+
+                    <div class="accordion-item">
+
+                        <h3 class="accordion-header">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#contenidoColeccion"
+                                aria-expanded="false"
+                                aria-controls="contenidoColeccion">
+
+                                ¿Qué productos incluye esta colección?
+
+                            </button>
+
+                        </h3>
+
+                        <div id="contenidoColeccion"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#informacionMerch">
+
+                            <div class="accordion-body">
+
+                                La colección presenta figuras coleccionables,
+                                juguetes, artículos temáticos y propuestas
+                                de vestimenta inspiradas en Avengers: Doomsday.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="accordion-item">
+
+                        <h3 class="accordion-header">
+
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#contenidoConceptual"
+                                aria-expanded="false"
+                                aria-controls="contenidoConceptual">
+
+                                ¿Los productos son oficiales?
+
+                            </button>
+
+                        </h3>
+
+                        <div id="contenidoConceptual"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#informacionMerch">
+
+                            <div class="accordion-body">
+
+                                Esta página es un proyecto académico.
+                                Las imágenes y descripciones se presentan
+                                con fines informativos y no representan
+                                una tienda oficial ni una oferta de venta.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- VOLVER AL INICIO -->
+            <div class="text-center mt-4">
+
+                <a href="../index.html" class="btn btn-outline-success">
+
+                    <i class="fa-solid fa-house me-2" aria-hidden="true"></i>
+                    Volver al inicio
+
+                </a>
+
+            </div>
+
         </div>
+
     </main>
 
     <!-- FOOTER -->
     <footer class="pie">
+
         <div class="container text-center">
+
             <p>
                 <span>Avengers: Doomsday</span>
                 <small>By: Jeanpierre Alexander Poma Davila</small>
             </p>
+
         </div>
+
     </footer>
 
-    <a class="volver-arriba" href="#top" aria-label="Volver al inicio de la página">
+    <!-- Volver arriba -->
+    <a class="volver-arriba"
+        href="#top"
+        aria-label="Volver al inicio de la página">
+
         <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+
     </a>
 
     <!-- Bootstrap JavaScript -->
