@@ -513,276 +513,235 @@
                     Registro de fans
                 </h2>
 
-                <form id="formularioFans"
-                      action="comunidad.html"
-                      method="get">
+                
+<form id="formularioFans"
+      action="comunidad.html"
+      method="get"
+      novalidate>
+
+    <fieldset class="formulario-campos">
+
+        <legend>Cuéntanos sobre ti</legend>
+
+        <div class="row g-3">
+
+            <!-- NOMBRE -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="nombre" class="form-label">
+                        Nombre
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           id="nombre"
+                           name="nombre"
+                           required
+                           minlength="2"
+                           maxlength="60"
+                           autocomplete="name">
+                </div>
+            </div>
+
+            <!-- CORREO -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="correo" class="form-label">
+                        Correo electrónico
+                    </label>
+
+                    <input type="email"
+                           class="form-control"
+                           id="correo"
+                           name="correo"
+                           required
+                           autocomplete="email">
+                </div>
+            </div>
+
+            <!-- TELÉFONO -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="telefono" class="form-label">
+                        Teléfono (opcional)
+                    </label>
+
+                    <input type="tel"
+                           class="form-control"
+                           id="telefono"
+                           name="telefono"
+                           pattern="[0-9+() -]{7,20}"
+                           title="Usa entre 7 y 20 caracteres: números, espacios o + ( ) -"
+                           placeholder="+51 999 999 999"
+                           autocomplete="tel">
+                </div>
+            </div>
+
+            <!-- FECHA -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="fecha-visita" class="form-label">
+                        Fecha de visita preferida
+                    </label>
+
+                    <input type="date"
+                           class="form-control"
+                           id="fecha-visita"
+                           name="fecha-visita"
+                           required>
+                </div>
+            </div>
+
+            <!-- ACOMPAÑANTES -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="acompanantes" class="form-label">
+                        Número de acompañantes (opcional)
+                    </label>
+
+                    <input type="number"
+                           class="form-control"
+                           id="acompanantes"
+                           name="acompanantes"
+                           min="0"
+                           max="5">
+                </div>
+            </div>
+
+            <!-- ACTIVIDAD -->
+            <div class="col-12 col-md-6">
+                <div class="campo-formulario">
+                    <label for="actividad" class="form-label">
+                        Actividad de interés
+                    </label>
+
+                    <select class="form-select"
+                            id="actividad"
+                            name="actividad"
+                            required>
+
+                        <option value="" selected disabled>
+                            Selecciona una actividad
+                        </option>
+
+                        <option value="proyeccion">
+                            Proyección para fans
+                        </option>
+
+                        <option value="conversatorio">
+                            Conversatorio
+                        </option>
+
+                        <option value="cosplay">
+                            Concurso de cosplay
+                        </option>
+
+                    </select>
+                </div>
+            </div>
+
+            <!-- EQUIPO FAVORITO -->
+            <div class="col-12">
+                <fieldset class="grupo-opciones">
+
+                    <legend>Equipo favorito</legend>
+
+                    <div class="form-check">
+                        <input class="form-check-input"
+                               type="radio"
+                               id="equipo-vengadores"
+                               name="equipo"
+                               value="vengadores"
+                               required>
+
+                        <label class="form-check-label"
+                               for="equipo-vengadores">
+                            Vengadores
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input"
+                               type="radio"
+                               id="equipo-xmen"
+                               name="equipo"
+                               value="xmen">
+
+                        <label class="form-check-label"
+                               for="equipo-xmen">
+                            X-Men
+                        </label>
+                    </div>
+
+                    <div class="form-check">
+                        <input class="form-check-input"
+                               type="radio"
+                               id="equipo-fantasticos"
+                               name="equipo"
+                               value="fantasticos">
+
+                        <label class="form-check-label"
+                               for="equipo-fantasticos">
+                            Los 4 Fantásticos
+                        </label>
+                    </div>
+
+                </fieldset>
+            </div>
+
+            <!-- COMENTARIOS -->
+            <div class="col-12">
+                <div class="campo-formulario">
+                    <label for="comentarios" class="form-label">
+                        Comentarios (opcional)
+                    </label>
+
+                    <textarea class="form-control"
+                              id="comentarios"
+                              name="comentarios"
+                              rows="4"
+                              maxlength="300"></textarea>
+                </div>
+            </div>
+
+            <!-- NOVEDADES -->
+            <div class="col-12">
+                <div class="form-check opcion-novedades">
+                    <input class="form-check-input"
+                           type="checkbox"
+                           id="novedades"
+                           name="novedades"
+                           value="si">
+
+                    <label class="form-check-label"
+                           for="novedades">
+                        Quiero recibir novedades sobre
+                        actividades para fans.
+                    </label>
+                </div>
+            </div>
+
+            <!-- BOTONES -->
+            <div class="col-12">
+                <div class="botones-formulario d-flex flex-wrap gap-2">
+
+                    <button class="btn btn-primary"
+                            type="submit">
+                        Enviar registro
+                    </button>
+
+                    <button class="btn btn-outline-light"
+                            type="reset">
+                        Limpiar formulario
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+    </fieldset>
+</form>
 
-                    <fieldset class="formulario-campos">
-
-                        <legend>Cuéntanos sobre ti</legend>
-
-                        <div class="row g-3">
-
-                            <!-- NOMBRE -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="nombre" class="form-label">
-                                        Nombre
-                                    </label>
-
-                                    <input type="text"
-                                        class="form-control"
-                                        id="nombre"
-                                        name="nombre"
-                                        required
-                                        minlength="2"
-                                        maxlength="60"
-                                        autocomplete="name">
-
-                                </div>
-
-                            </div>
-
-                            <!-- CORREO -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="correo" class="form-label">
-                                        Correo electrónico
-                                    </label>
-
-                                    <input type="email"
-                                        class="form-control"
-                                        id="correo"
-                                        name="correo"
-                                        required
-                                        autocomplete="email">
-
-                                </div>
-
-                            </div>
-
-                            <!-- TELÉFONO -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="telefono" class="form-label">
-                                        Teléfono (opcional)
-                                    </label>
-
-                                    <input type="tel"
-                                        class="form-control"
-                                        id="telefono"
-                                        name="telefono"
-                                        pattern="[0-9+() -]{7,20}"
-                                        title="Usa entre 7 y 20 caracteres: números, espacios o + ( ) -"
-                                        placeholder="+51 999 999 999"
-                                        autocomplete="tel">
-
-                                </div>
-
-                            </div>
-
-                            <!-- FECHA -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="fecha-visita" class="form-label">
-                                        Fecha de visita preferida
-                                    </label>
-
-                                    <input type="date"
-                                        class="form-control"
-                                        id="fecha-visita"
-                                        name="fecha-visita"
-                                        required>
-
-                                </div>
-
-                            </div>
-
-                            <!-- ACOMPAÑANTES -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="acompanantes" class="form-label">
-                                        Número de acompañantes (opcional)
-                                    </label>
-
-                                    <input type="number"
-                                        class="form-control"
-                                        id="acompanantes"
-                                        name="acompanantes"
-                                        min="0"
-                                        max="5">
-
-                                </div>
-
-                            </div>
-
-                            <!-- ACTIVIDAD -->
-                            <div class="col-12 col-md-6">
-
-                                <div class="campo-formulario">
-
-                                    <label for="actividad" class="form-label">
-                                        Actividad de interés
-                                    </label>
-
-                                    <select class="form-select"
-                                            id="actividad"
-                                            name="actividad"
-                                            required>
-
-                                        <option value="" selected disabled>
-                                            Selecciona una actividad
-                                        </option>
-
-                                        <option value="proyeccion">
-                                            Proyección para fans
-                                        </option>
-
-                                        <option value="conversatorio">
-                                            Conversatorio
-                                        </option>
-
-                                        <option value="cosplay">
-                                            Concurso de cosplay
-                                        </option>
-
-                                    </select>
-
-                                </div>
-
-                            </div>
-
-                            <!-- EQUIPO FAVORITO -->
-                            <div class="col-12">
-
-                                <fieldset class="grupo-opciones">
-
-                                    <legend>Equipo favorito</legend>
-
-                                    <div class="form-check">
-
-                                        <input class="form-check-input"
-                                            type="radio"
-                                            id="equipo-vengadores"
-                                            name="equipo"
-                                            value="vengadores"
-                                            required>
-
-                                        <label class="form-check-label"
-                                            for="equipo-vengadores">
-                                            Vengadores
-                                        </label>
-
-                                    </div>
-
-                                    <div class="form-check">
-
-                                        <input class="form-check-input"
-                                            type="radio"
-                                            id="equipo-xmen"
-                                            name="equipo"
-                                            value="xmen">
-
-                                        <label class="form-check-label"
-                                            for="equipo-xmen">
-                                            X-Men
-                                        </label>
-
-                                    </div>
-
-                                    <div class="form-check">
-
-                                        <input class="form-check-input"
-                                            type="radio"
-                                            id="equipo-fantasticos"
-                                            name="equipo"
-                                            value="fantasticos">
-
-                                        <label class="form-check-label"
-                                            for="equipo-fantasticos">
-                                            Los 4 Fantásticos
-                                        </label>
-
-                                    </div>
-
-                                </fieldset>
-
-                            </div>
-
-                            <!-- COMENTARIOS -->
-                            <div class="col-12">
-
-                                <div class="campo-formulario">
-
-                                    <label for="comentarios" class="form-label">
-                                        Comentarios (opcional)
-                                    </label>
-
-                                    <textarea class="form-control"
-                                        id="comentarios"
-                                        name="comentarios"
-                                        rows="4"
-                                        maxlength="300"></textarea>
-
-                                </div>
-
-                            </div>
-
-                            <!-- NOVEDADES -->
-                            <div class="col-12">
-
-                                <div class="form-check opcion-novedades">
-
-                                    <input class="form-check-input"
-                                        type="checkbox"
-                                        id="novedades"
-                                        name="novedades"
-                                        value="si">
-
-                                    <label class="form-check-label"
-                                        for="novedades">
-                                        Quiero recibir novedades sobre
-                                        actividades para fans.
-                                    </label>
-
-                                </div>
-
-                            </div>
-
-                            <!-- BOTONES -->
-                            <div class="col-12">
-
-                                <div class="botones-formulario d-flex flex-wrap gap-2">
-
-                                    <button class="btn btn-primary"
-                                            type="submit">
-                                        Enviar registro
-                                    </button>
-
-                                    <button class="btn btn-outline-light"
-                                            type="reset">
-                                        Limpiar formulario
-                                    </button>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </fieldset>
-
-                </form>
 
             </div>
 
