@@ -29,7 +29,7 @@
 
 <body>
 
-    <!-- Accesibilidad -->
+    <!-- ACCESIBILIDAD -->
     <a class="saltar-contenido" href="#contenido">
         Saltar al contenido
     </a>
@@ -128,7 +128,9 @@
 
             <div class="container text-center">
 
-                <p class="sobrelinea">FANS EN PERÚ</p>
+                <span class="badge text-bg-success mb-3">
+                    FANS EN PERÚ
+                </span>
 
                 <h1 id="titulo-principal">
                     Únete a la comunidad
@@ -142,6 +144,20 @@
             </div>
 
         </section>
+
+        <!-- AVISO INFORMATIVO BOOTSTRAP -->
+        <div class="container mt-4">
+
+            <div class="alert alert-info" role="note">
+
+                <i class="fa-solid fa-circle-info me-2" aria-hidden="true"></i>
+
+                Las actividades presentadas son propuestas para la comunidad
+                de fans y no representan eventos oficiales anunciados por Marvel.
+
+            </div>
+
+        </div>
 
         <!-- ACTIVIDADES PARA FANS -->
         <section class="container actividades-comunidad my-5"
@@ -160,9 +176,14 @@
 
                         <img src="../img/personajes.jpg"
                              class="card-img-top"
-                             alt="Imagen de los personajes de Avengers">
+                             alt="Imagen de los personajes de Avengers"
+                             loading="lazy">
 
                         <div class="card-body d-flex flex-column">
+
+                            <span class="badge text-bg-success mb-2">
+                                Encuentro
+                            </span>
 
                             <h3 class="card-title">
                                 Encuentro de fans
@@ -192,9 +213,14 @@
 
                         <img src="../img/trono.jpg"
                              class="card-img-top"
-                             alt="Doctor Doom sentado en su trono">
+                             alt="Doctor Doom sentado en su trono"
+                             loading="lazy">
 
                         <div class="card-body d-flex flex-column">
+
+                            <span class="badge text-bg-primary mb-2">
+                                Universo Marvel
+                            </span>
 
                             <h3 class="card-title">
                                 Universo Marvel
@@ -224,9 +250,14 @@
 
                         <img src="../img/funko%20pop.jpg"
                              class="card-img-top"
-                             alt="Figura coleccionable de Marvel">
+                             alt="Figura coleccionable de Marvel"
+                             loading="lazy">
 
                         <div class="card-body d-flex flex-column">
+
+                            <span class="badge text-bg-warning mb-2">
+                                Coleccionismo
+                            </span>
 
                             <h3 class="card-title">
                                 Coleccionismo
@@ -412,6 +443,88 @@
 
         </section>
 
+        <!-- INFORMACIÓN PARA LOS FANS -->
+        <section class="container my-5"
+            aria-labelledby="titulo-informacion">
+
+            <h2 id="titulo-informacion" class="text-center mb-4">
+                Información para los participantes
+            </h2>
+
+            <div class="accordion" id="informacionComunidad">
+
+                <!-- PREGUNTA 1 -->
+                <div class="accordion-item">
+
+                    <h3 class="accordion-header">
+
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#participacion"
+                            aria-expanded="false"
+                            aria-controls="participacion">
+
+                            ¿Cómo puedo participar?
+
+                        </button>
+
+                    </h3>
+
+                    <div id="participacion"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#informacionComunidad">
+
+                        <div class="accordion-body">
+
+                            Completa el formulario de registro indicando
+                            tus datos y la actividad de tu interés.
+                            El formulario es una demostración académica.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PREGUNTA 2 -->
+                <div class="accordion-item">
+
+                    <h3 class="accordion-header">
+
+                        <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#actividades"
+                            aria-expanded="false"
+                            aria-controls="actividades">
+
+                            ¿Las actividades tienen fechas oficiales?
+
+                        </button>
+
+                    </h3>
+
+                    <div id="actividades"
+                        class="accordion-collapse collapse"
+                        data-bs-parent="#informacionComunidad">
+
+                        <div class="accordion-body">
+
+                            No. Las fechas y actividades mostradas son
+                            propuestas orientativas. Consulta los canales
+                            oficiales para conocer próximos anuncios.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
         <!-- FORMULARIO DE REGISTRO -->
         <section class="seccion-formulario"
             aria-labelledby="titulo-formulario">
@@ -437,8 +550,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="nombre"
-                                           class="form-label">
+                                    <label for="nombre" class="form-label">
                                         Nombre
                                     </label>
 
@@ -460,8 +572,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="correo"
-                                           class="form-label">
+                                    <label for="correo" class="form-label">
                                         Correo electrónico
                                     </label>
 
@@ -481,8 +592,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="telefono"
-                                           class="form-label">
+                                    <label for="telefono" class="form-label">
                                         Teléfono (opcional)
                                     </label>
 
@@ -504,8 +614,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="fecha-visita"
-                                           class="form-label">
+                                    <label for="fecha-visita" class="form-label">
                                         Fecha de visita preferida
                                     </label>
 
@@ -524,8 +633,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="acompanantes"
-                                           class="form-label">
+                                    <label for="acompanantes" class="form-label">
                                         Número de acompañantes (opcional)
                                     </label>
 
@@ -545,8 +653,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="actividad"
-                                           class="form-label">
+                                    <label for="actividad" class="form-label">
                                         Actividad de interés
                                     </label>
 
@@ -639,8 +746,7 @@
 
                                 <div class="campo-formulario">
 
-                                    <label for="comentarios"
-                                           class="form-label">
+                                    <label for="comentarios" class="form-label">
                                         Comentarios (opcional)
                                     </label>
 
@@ -737,7 +843,7 @@
 
     </a>
 
-    <!-- jQuery -->
+    <!-- jQuery: una sola carga -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
     <!-- Bootstrap -->
