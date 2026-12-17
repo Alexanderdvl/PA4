@@ -12,17 +12,13 @@ $.validator.addMethod("telefonoPeru", function (value, element) {
 
 }, "Ingresa un teléfono válido.");
 
-
 $(document).ready(function () {
 
-    // Comprobamos que exista el formulario.
     if ($("#formularioFans").length > 0) {
 
         $("#formularioFans").validate({
 
-            // Configuración de los campos.
             rules: {
-
                 nombre: {
                     required: true,
                     minlength: 2,
@@ -58,12 +54,9 @@ $(document).ready(function () {
                 comentarios: {
                     maxlength: 300
                 }
-
             },
 
-            // Mensajes personalizados en español.
             messages: {
-
                 nombre: {
                     required: "Escribe tu nombre.",
                     minlength: "El nombre debe tener al menos 2 caracteres.",
@@ -95,24 +88,19 @@ $(document).ready(function () {
                 comentarios: {
                     maxlength: "No puedes superar los 300 caracteres."
                 }
-
             },
 
-            // Presentación de los errores.
             errorElement: "small",
             errorClass: "text-danger d-block mt-1",
 
-            // Resaltar los campos incorrectos.
             highlight: function (element) {
                 $(element).addClass("is-invalid");
             },
 
-            // Quitar el resaltado cuando el campo sea válido.
             unhighlight: function (element) {
                 $(element).removeClass("is-invalid");
             },
 
-            // Ubicar el mensaje del grupo de radios.
             errorPlacement: function (error, element) {
 
                 if (element.attr("name") === "equipo") {
@@ -120,14 +108,15 @@ $(document).ready(function () {
                 } else {
                     error.insertAfter(element);
                 }
-
             },
 
-            // Validación completada.
             submitHandler: function (form) {
 
-                form.submit();
+                $("#mensajeExito").removeClass("d-none");
 
+                $("#mensajeExito").attr("tabindex", "-1").trigger("focus");
+
+                return false;
             }
 
         });
